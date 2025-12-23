@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Angad05-hub/deadline-ai/static/css/main.e6c13ad2.css",
-    "main.js": "/Angad05-hub/deadline-ai/static/js/main.2334e6e8.js",
+    "main.js": "/Angad05-hub/deadline-ai/static/js/main.db8ff904.js",
     "static/js/453.e73289be.chunk.js": "/Angad05-hub/deadline-ai/static/js/453.e73289be.chunk.js",
     "index.html": "/Angad05-hub/deadline-ai/index.html",
     "main.e6c13ad2.css.map": "/Angad05-hub/deadline-ai/static/css/main.e6c13ad2.css.map",
-    "main.2334e6e8.js.map": "/Angad05-hub/deadline-ai/static/js/main.2334e6e8.js.map",
+    "main.db8ff904.js.map": "/Angad05-hub/deadline-ai/static/js/main.db8ff904.js.map",
     "453.e73289be.chunk.js.map": "/Angad05-hub/deadline-ai/static/js/453.e73289be.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.e6c13ad2.css",
-    "static/js/main.2334e6e8.js"
+    "static/js/main.db8ff904.js"
   ]
 }
